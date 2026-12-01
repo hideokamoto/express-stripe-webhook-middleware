@@ -73,7 +73,7 @@
     "@vitest/coverage-v8": "^2.1.8",
     "eslint": "^9.17.0",
     "express": "^5.0.0",
-    "np": "^10.2.0",
+    "np": "^12.0.0",
     "stripe": "^17.5.0",
     "supertest": "^7.0.0",
     "typescript": "^5.7.2",
