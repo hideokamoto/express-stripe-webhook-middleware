@@ -93,5 +93,5 @@
     "tests": true,
     "2fa": true
   },
-  "packageManager": "pnpm@10.34.9"
+  "packageManager": "pnpm@12.26.0"
 }
