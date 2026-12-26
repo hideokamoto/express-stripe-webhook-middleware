@@ -186,7 +186,7 @@ importers:
   .:
     dependencies:
       body-parser:
-        specifier: ^2.0.0
+        specifier: ^2.3.0
         version: 2.4.0(supports-color@10.2.2)
     devDependencies:
       '@eslint/js':
