@@ -274,7 +274,7 @@ app.listen(4242, () => {
 
 ## Requirements
 
-- Node.js >= 18
+- Node.js >= 20
 - Express ^4.18.0 || ^5.0.0
 - Stripe SDK ^14.0.0 || newer
 
