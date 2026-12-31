@@ -274,7 +274,7 @@ app.listen(4242, () => {
 
 ## Requirements
 
-- Node.js >= 20
+- Node.js 22.x, 24.x, or 26.x and later ([end-of-life](https://nodejs.org/en/about/previous-releases) versions are not supported)
 - Express ^4.18.0 || ^5.0.0
 - Stripe SDK ^14.0.0 || newer
 
